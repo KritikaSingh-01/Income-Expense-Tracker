@@ -1,6 +1,6 @@
 # Income & Expense Tracker
 
-A responsive Income & Expense Tracker built using HTML, CSS, and JavaScript. It allows users to add, manage, and delete transactions while automatically calculating total income, expenses, and balance.
+A responsive Income & Expense Tracker developed using HTML, CSS, and JavaScript. It helps users manage their finances by recording income and expense transactions with descriptions, amounts, categories, and dates. The application automatically calculates total income, total expenses, and remaining balance. It also supports transaction deletion, Local Storage for data persistence, and Light/Dark Mode for an improved user experience.
 
 ## Features
 - Add income and expense transactions.
